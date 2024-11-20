@@ -5,3 +5,4 @@
 - feat: build storefront home page with category navigation
 - feat: implement shopping cart with Redis session persistence
 - feat: add product detail page with image gallery and add-to-cart
+- feat: implement Stripe PaymentIntents and checkout flow
