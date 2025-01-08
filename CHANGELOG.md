@@ -8,3 +8,4 @@
 - feat: implement Stripe PaymentIntents and checkout flow
 - feat: add Stripe webhook handler for payment capture and fulfilment
 - feat: implement atomic inventory hold on checkout to prevent overselling
+- fix: webhook signature verification rejects tampered payloads
