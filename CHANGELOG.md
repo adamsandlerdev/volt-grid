@@ -11,3 +11,4 @@
 - fix: webhook signature verification rejects tampered payloads
 - feat: add admin panel with product and category management
 - feat: add order management with status transitions and refund support
+- feat: add Google OAuth login with role assignment on first sign-in
