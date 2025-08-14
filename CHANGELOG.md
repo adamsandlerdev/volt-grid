@@ -12,3 +12,4 @@
 - feat: add admin panel with product and category management
 - feat: add order management with status transitions and refund support
 - feat: add Google OAuth login with role assignment on first sign-in
+- feat: add email verification flow with SMTP and Mailpit support
