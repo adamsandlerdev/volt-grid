@@ -14,3 +14,4 @@
 - feat: add Google OAuth login with role assignment on first sign-in
 - feat: add email verification flow with SMTP and Mailpit support
 - feat: add BullMQ job queue for email sending and catalog indexing
+- feat: add AI chat assistant with streaming product recommendations
