@@ -15,3 +15,4 @@
 - feat: add email verification flow with SMTP and Mailpit support
 - feat: add BullMQ job queue for email sending and catalog indexing
 - feat: add AI chat assistant with streaming product recommendations
+- feat: add pgvector semantic search to catalog using text embeddings
