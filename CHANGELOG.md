@@ -16,3 +16,4 @@
 - feat: add BullMQ job queue for email sending and catalog indexing
 - feat: add AI chat assistant with streaming product recommendations
 - feat: add pgvector semantic search to catalog using text embeddings
+- feat: add AI intent extraction to parse natural language cart requests
