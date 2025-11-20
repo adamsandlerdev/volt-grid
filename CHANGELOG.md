@@ -19,3 +19,4 @@
 - feat: add AI intent extraction to parse natural language cart requests
 - fix: idempotent Stripe refunds prevent double-credit on webhook retry
 - perf: add pgvector HNSW index and reduce embedding query latency
+- feat: add personalized product recommendations based on order history
