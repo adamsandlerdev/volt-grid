@@ -20,3 +20,4 @@
 - fix: idempotent Stripe refunds prevent double-credit on webhook retry
 - perf: add pgvector HNSW index and reduce embedding query latency
 - feat: add personalized product recommendations based on order history
+- feat: add admin fulfillment dashboard with order timeline view
