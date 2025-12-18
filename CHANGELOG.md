@@ -21,3 +21,4 @@
 - perf: add pgvector HNSW index and reduce embedding query latency
 - feat: add personalized product recommendations based on order history
 - feat: add admin fulfillment dashboard with order timeline view
+- fix: inventory hold released correctly on payment failure and expiry
