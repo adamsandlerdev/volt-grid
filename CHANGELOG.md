@@ -22,3 +22,4 @@
 - feat: add personalized product recommendations based on order history
 - feat: add admin fulfillment dashboard with order timeline view
 - fix: inventory hold released correctly on payment failure and expiry
+- feat: add customer account page with order history and re-order button
