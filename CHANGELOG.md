@@ -24,3 +24,4 @@
 - fix: inventory hold released correctly on payment failure and expiry
 - feat: add customer account page with order history and re-order button
 - feat: add keyword and semantic hybrid search with score fusion
+- chore: add structured logging with Pino and request correlation IDs
