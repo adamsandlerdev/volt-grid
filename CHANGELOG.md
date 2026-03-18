@@ -27,3 +27,4 @@
 - chore: add structured logging with Pino and request correlation IDs
 - fix: cart token cookie uses SameSite=Strict for CSRF protection
 - feat: add admin returns management with partial and full refund support
+- feat: add health check endpoints for database and Redis
