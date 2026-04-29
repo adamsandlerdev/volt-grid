@@ -30,3 +30,4 @@
 - feat: add health check endpoints for database and Redis
 - refactor: split monolithic app.module into feature modules
 - fix: order cancellation correctly voids Stripe PaymentIntent
+- feat: add analytics event tracking for page views and add-to-cart
