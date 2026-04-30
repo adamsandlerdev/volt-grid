@@ -37,3 +37,4 @@
 - feat: add wishlist feature with persistent server-side storage
 - chore: add Prettier and ESLint and format entire codebase
 - fix: password reset token expires after 1 hour, not 24
+- chore: cut develop branch for v3.0 milestone
