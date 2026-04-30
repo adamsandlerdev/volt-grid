@@ -41,3 +41,4 @@
 - refactor: extract Stripe logic into dedicated StripeService
 - feat: add product review and rating submission to storefront
 - fix: semantic search falls back to full-text when no embeddings exist
+- chore: bump version to 3.0.0 in package.json files
