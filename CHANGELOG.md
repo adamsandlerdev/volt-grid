@@ -43,3 +43,4 @@
 - fix: semantic search falls back to full-text when no embeddings exist
 - chore: bump version to 3.0.0 in package.json files
 - fix: final smoke-test fixes before v3.0 release
+- docs: write v3.0 release notes in CHANGELOG
