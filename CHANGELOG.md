@@ -43,3 +43,4 @@
 - fix: coupon stacking prevention applied at checkout total calculation
 - feat: add Server-Sent Events for streaming AI chat token by token
 - feat: add typing indicator and smooth token append animation
+- fix: SSE connection tears down cleanly when user navigates away
