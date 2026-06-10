@@ -33,3 +33,4 @@
 - feat: add analytics event tracking for page views and add-to-cart
 - perf: paginate admin order list and add date-range filter
 - feat: add product slug and SEO-friendly URLs to storefront
+- fix: Google OAuth callback handles account linking for existing emails
