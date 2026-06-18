@@ -39,3 +39,4 @@
 - fix: password reset token expires after 1 hour, not 24
 - chore: cut develop branch for v3.0 milestone
 - feat: add multi-currency display on develop
+- feat: add promotional coupon code system prototype
