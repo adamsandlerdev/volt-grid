@@ -34,3 +34,4 @@
 - perf: paginate admin order list and add date-range filter
 - feat: add product slug and SEO-friendly URLs to storefront
 - fix: Google OAuth callback handles account linking for existing emails
+- feat: add wishlist feature with persistent server-side storage
