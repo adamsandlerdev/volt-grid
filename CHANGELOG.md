@@ -35,3 +35,4 @@
 - feat: add product slug and SEO-friendly URLs to storefront
 - fix: Google OAuth callback handles account linking for existing emails
 - feat: add wishlist feature with persistent server-side storage
+- chore: add Prettier and ESLint and format entire codebase
