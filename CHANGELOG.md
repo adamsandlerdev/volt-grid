@@ -38,3 +38,4 @@
 - chore: add Prettier and ESLint and format entire codebase
 - fix: password reset token expires after 1 hour, not 24
 - feat: add admin dashboard metric cards for revenue, orders, and users
+- refactor: extract Stripe logic into dedicated StripeService
