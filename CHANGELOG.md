@@ -40,3 +40,4 @@
 - feat: add admin dashboard metric cards for revenue, orders, and users
 - refactor: extract Stripe logic into dedicated StripeService
 - feat: add product review and rating submission to storefront
+- fix: semantic search falls back to full-text when no embeddings exist
