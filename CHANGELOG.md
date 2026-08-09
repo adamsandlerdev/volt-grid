@@ -41,3 +41,4 @@
 - feat: add multi-currency display on develop
 - feat: add promotional coupon code system prototype
 - fix: coupon stacking prevention applied at checkout total calculation
+- chore: rebase develop onto latest main
