@@ -42,3 +42,4 @@
 - feat: add product review and rating submission to storefront
 - fix: semantic search falls back to full-text when no embeddings exist
 - feat: add order export to CSV from admin panel
+- fix: cart item quantity validated server-side against stock level
