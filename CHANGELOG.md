@@ -42,3 +42,4 @@
 - feat: add promotional coupon code system prototype
 - fix: coupon stacking prevention applied at checkout total calculation
 - chore: rebase develop onto latest main
+- feat: add bulk order export with date range and status filters
