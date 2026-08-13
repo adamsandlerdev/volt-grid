@@ -45,3 +45,4 @@
 - fix: cart item quantity validated server-side against stock level
 - docs: update README with Stripe webhook and AI model setup guide
 - chore: bump all dependencies and resolve peer version conflicts
+- feat: add back-in-stock notification subscription for out-of-stock items
